@@ -1,0 +1,68 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<!-- JustWait: join page -->
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Join a queue – JustWait</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="page-join">
+
+<div class="site-header">
+  <a class="brand" href="index.html">
+    <span class="brand-mark">Q</span>
+    <span><strong>JustWait</strong><small>Student Services</small></span>
+  </a>
+  <div class="header-actions">
+    <a class="staff" href="login.html">Staff sign in</a>
+  </div>
+</div>
+
+<div class="page">
+  <a class="back" href="index.html">← Back to services</a>
+  <div class="split">
+    <div>
+      <p class="eyebrow">Join a virtual queue</p>
+      <h1 class="page-title" id="join-title">Join the queue</h1>
+      <p class="lead">Sign in or create your student account to receive a ticket.</p>
+
+      <div class="auth-switch">
+        <button type="button" id="register-mode">Create account</button>
+        <button type="button" id="login-mode">I already have an account</button>
+      </div>
+
+      <form id="join-form" action="#"><div> <!-- novalidate: disables the browser's default validation, allowing for custom validation logic to be implemented in JavaScript -->
+        <div class="field" id="name-field">
+          <div class="field-head"><label for="name">Full name</label><small>REQUIRED</small></div>
+          <input id="name" type="text" maxlength="100" />
+        </div>
+        <div class="field">
+          <div class="field-head"><label for="sid">Student ID</label><small>REQUIRED</small></div>
+          <input id="sid" type="text" maxlength="40" />
+        </div>
+        <div class="field">
+          <div class="field-head"><label for="student-password">Password</label><small>REQUIRED</small></div>
+          <input id="student-password" type="password" />
+        </div>
+        <p class="info-note">For this course-project prototype, student IDs are accepted as entered and are not verified against E-JUST records. Use fictional test details for demonstrations.</p>
+        <p id="join-message" class="form-message"></p>
+        <button class="btn" id="join-submit" type="submit">Create account and join →</button>
+      </div></form>
+    </div>
+
+    <div class="summary">
+      <span class="icon" id="summary-icon">Q</span>
+      <p class="eyebrow spaced">You're joining</p>
+      <h2 id="service-title">Loading…</h2>
+      <div class="row"><span>People waiting</span><b id="waiting">—</b></div>
+      <div class="row"><span>Currently serving</span><b id="serving">—</b></div>
+      <p class="hint" id="queue-note">Queue information updates automatically.</p>
+    </div>
+  </div>
+</div>
+<script type="text/javascript" src="app.js" defer="defer"></script>
+</body>
+</html>

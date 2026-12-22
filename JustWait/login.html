@@ -1,0 +1,46 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<!-- JustWait: login page -->
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Staff sign in – JustWait</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="page-login">
+
+<div class="site-header">
+  <a class="brand" href="index.html">
+    <span class="brand-mark">Q</span>
+    <span><strong>JustWait</strong><small>Student Services</small></span>
+  </a>
+  <div class="header-actions">
+    <a class="staff" href="login.html">Staff sign in</a>
+  </div>
+</div>
+
+<div class="page">
+  <div class="login-box">
+    <p class="eyebrow">Staff area</p>
+    <h1>Staff sign in</h1>
+    <p class="lead compact">Sign in with your assigned JustWait staff account.</p>
+    <form id="login-form" action="#"><div>
+      <div class="field">
+        <div class="field-head"><label for="email">Email</label></div>
+        <input id="email" type="text" />
+      </div>
+      <div class="field">
+        <div class="field-head"><label for="password">Password</label></div>
+        <input id="password" type="password" />
+      </div>
+      <p id="login-error" class="form-message error"></p>
+      <button class="btn" id="login-submit" type="submit">Sign in →</button>
+    </div></form>
+    <p class="hint">Demo staff credentials are listed in the project's README.md.</p>
+  </div>
+</div>
+<script type="text/javascript" src="app.js" defer="defer"></script>
+</body>
+</html>

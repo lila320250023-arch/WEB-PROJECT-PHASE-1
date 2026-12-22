@@ -1,0 +1,7 @@
+// Copy this file to config.js and paste your Supabase project details.
+// Project Settings > API: Project URL and anon/public key.
+// The anon key is intended for browser use; protect data with the SQL RLS policies.
+window.JUSTWAIT_CONFIG = {
+  url: "https://YOUR-PROJECT.supabase.co",
+  anonKey: "YOUR_SUPABASE_ANON_PUBLIC_KEY"
+};
